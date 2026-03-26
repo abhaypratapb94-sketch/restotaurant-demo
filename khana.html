@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>***Restaurant Name***</title>
+<style>
+    :root {
+        --primary-color: #ff5733;
+        --text-color: #333;
+    }
+    body { margin:0; font-family: Arial, sans-serif; background:#fff; color: var(--text-color); }
+    header { background: var(--primary-color); color:#fff; padding:20px; text-align:center; }
+    header img { max-width:120px; margin-bottom:10px; }
+    header h1 { margin:0; font-size:2.5em; }
+    header p { margin:5px 0 10px 0; font-size:1.1em; }
+    .cta-btn { background:#fff; color: var(--primary-color); padding:12px 20px; text-decoration:none; font-weight:bold; border-radius:5px; margin:5px; display:inline-block; }
+    .hero { background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat; height:50vh; display:flex; justify-content:center; align-items:center; flex-direction:column; text-align:center; color:#fff; text-shadow: 2px 2px 5px #000; }
+    .menu { padding:40px 20px; max-width:1000px; margin:0 auto; }
+    .menu h2 { text-align:center; color: var(--primary-color); margin-bottom:30px; }
+    .menu-cards { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+    .card { border:1px solid #ddd; border-radius:8px; width:220px; overflow:hidden; box-shadow:0 2px 5px rgba(0,0,0,0.1); text-align:center; background:#fff; }
+    .card img { width:100%; height:150px; object-fit:cover; }
+    .card h3 { margin:10px 0; color: var(--text-color); }
+    .card p { margin:5px 0 15px 0; color:#555; font-size:0.95em; }
+    .card .card-btn { background: var(--primary-color); color:#fff; padding:10px 15px; text-decoration:none; border-radius:5px; font-weight:bold; margin-bottom:15px; display:inline-block; }
+    .contact { background:#f4f4f4; padding:40px 20px; text-align:center; }
+    .contact h2 { color: var(--primary-color); margin-bottom:20px; }
+    .contact a { display:inline-block; margin:5px; color: var(--primary-color); text-decoration:none; font-weight:bold; }
+    @media(max-width:600px){ .menu-cards { flex-direction:column; align-items:center; } .card { width:90%; } }
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://via.placeholder.com/120x60.png?text=Logo" alt="Restaurant Logo">
+    <h1>***Restaurant Name***</h1>
+    <p>Delicious food delivered fast!</p>
+    <a href="tel:XXXXXXXXXXX" class="cta-btn">Call Now</a>
+    <a href="https://wa.me/XXXXXXXXXXX?text=Hello" class="cta-btn" target="_blank">Order on WhatsApp</a>
+</header>
+
+<section class="hero">
+    <h2>Welcome to ***Restaurant Name***</h2>
+    <p>Experience tasty dishes at your doorstep</p>
+</section>
+
+<section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1603074936964-28d3d58a0f62?auto=format&fit=crop&w=800&q=80" alt="Paneer Butter Masala">
+            <h3>Paneer Butter Masala</h3>
+            <p>₹250 - Creamy tomato gravy with soft paneer cubes</p>
+            <a href="tel:XXXXXXXXXXX" class="card-btn">Call to Order</a>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80" alt="Veg Biryani">
+            <h3>Veg Biryani</h3>
+            <p>₹200 - Aromatic rice with mixed vegetables</p>
+            <a href="tel:XXXXXXXXXXX" class="card-btn">Call to Order</a>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1599785209707-44e6c4f7ee6b?auto=format&fit=crop&w=800&q=80" alt="French Fries">
+            <h3>French Fries</h3>
+            <p>₹100 - Crispy golden fries</p>
+            <a href="tel:XXXXXXXXXXX" class="card-btn">Call to Order</a>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1617196034373-1c4605b8d6ff?auto=format&fit=crop&w=800&q=80" alt="Chicken Tikka">
+            <h3>Chicken Tikka</h3>
+            <p>₹300 - Spicy grilled chicken chunks</p>
+            <a href="tel:XXXXXXXXXXX" class="card-btn">Call to Order</a>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1601924572183-c9e011d1ef3c?auto=format&fit=crop&w=800&q=80" alt="Veg Pizza">
+            <h3>Veg Pizza</h3>
+            <p>₹350 - Cheesy pizza with fresh vegetables</p>
+            <a href="tel:XXXXXXXXXXX" class="card-btn">Call to Order</a>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>Address: 123 Street, City</p>
+    <p>Phone: <a href="tel:XXXXXXXXXXX">XXXXXXXXXXX</a></p>
+    <p>Order on WhatsApp: <a href="https://wa.me/XXXXXXXXXXX?text=Hello" target="_blank">Message Now</a></p>
+</section>
+
+</body>
+</html>
